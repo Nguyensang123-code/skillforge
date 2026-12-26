@@ -2,8 +2,8 @@ import type { ProState, RuleModule } from './types';
 
 export const PRO_CONFIG = {
   priceUsd: 15,
-  // Connected to official Gumroad storefront once published
-  checkoutUrl: 'https://sangster343.gumroad.com',
+  // Connected to official Gumroad storefront
+  checkoutUrl: 'https://sangster343.gumroad.com/l/skillforge-pro',
   gumroadProductId: '',
   repoLaunchUrl: 'https://nguyensang123-code.github.io/repolaunch/',
   skillForgeRepoUrl: 'https://github.com/Nguyensang123-code/skillforge'
