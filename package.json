@@ -1,0 +1,20 @@
+{
+  "name": "skillforge",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Design, audit, and compile token-efficient AGENTS.md, CLAUDE.md, Cursor rules, Copilot instructions, and SKILL.md bundles in seconds.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
